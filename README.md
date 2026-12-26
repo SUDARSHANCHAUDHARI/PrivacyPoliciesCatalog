@@ -1,6 +1,6 @@
 # Privacy Policies Catalog
 
-Private umbrella catalog for the **39** repositories in the SudarshanTechLabs **Privacy Policies** category.
+Catalog of the **39** repositories in the SudarshanTechLabs **Privacy Policies** category.
 
 ## Repositories
 
